@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Touchpad Disappears After Restart | FixMyKeys</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
+
+        body {
+            background-color: #f9fafc;
+            color: #2b2b2b;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #2b4c7e;
+        }
+
+        .tittle {
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        .tittle h1 {
+            font-size: 2.2rem;
+            color: #1a2b4c;
+        }
+
+        .guide {
+            max-width: 800px;
+            margin: 50px auto;
+            text-align: left;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .guide:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .step {
+            margin-bottom: 30px;
+        }
+
+        .step h2 {
+            color: #2b4c7e;
+            margin-bottom: 10px;
+        }
+
+        .step p,
+        .step ol,
+        .step ul {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .step ol,
+        .step ul {
+            margin-left: 20px;
+        }
+
+        .back-btn {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .back-btn a {
+            text-decoration: none;
+            background: #2b4c7e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            transition: 0.3s ease;
+        }
+
+        .back-btn a:hover {
+            background: #1e3560;
+        }
+    </style>
+
+    <header>
+        <h2>FixMyKeys</h2>
+    </header>
+
+    <main class="container">
+        <section class="title">
+            <h1>Touchpad Disappears After Restart</h1>
+            <p>If your touchpad stops working or disappears from Device Manager after restarting your computer, try
+                these solutions below.</p>
+        </section>
+
+        <section class="guide">
+            <div class="step">
+                <h2>🔍 Step 1: Check for Disabled Touchpad in BIOS</h2>
+                <ol>
+                    <li>Restart your laptop and enter the BIOS/UEFI setup (usually by pressing <b>F2</b>, <b>Del</b>, or
+                        <b>Esc</b> during boot).
+                    </li>
+                    <li>Look for an option named <b>Internal Pointing Device</b> or <b>Touchpad</b>.</li>
+                    <li>If disabled, enable it and save changes before exiting.</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>⚙️ Step 2: Reinstall the Touchpad Driver</h2>
+                <ol>
+                    <li>Press <b>Windows + X</b> → select <b>Device Manager</b>.</li>
+                    <li>Expand <b>Mice and other pointing devices</b>.</li>
+                    <li>If your touchpad is missing, go to <b>Action → Scan for hardware changes</b>.</li>
+                    <li>If it reappears, right-click it → <b>Update driver</b>.</li>
+                    <li>If still missing, download the official touchpad driver from your laptop manufacturer’s website.
+                    </li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>🔁 Step 3: Prevent Windows from Replacing the Driver</h2>
+                <p>Windows updates may replace manufacturer drivers with generic ones that cause issues.</p>
+                <ol>
+                    <li>Go to <b>Control Panel → System → Advanced System Settings</b>.</li>
+                    <li>Under <b>Hardware</b>, click <b>Device Installation Settings</b>.</li>
+                    <li>Select <b>No (your device might not work as expected)</b> → Save Changes.</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>🧰 Step 4: Enable Hidden Devices</h2>
+                <p>Sometimes the touchpad device is hidden in Device Manager.</p>
+                <ol>
+                    <li>Open <b>Device Manager</b>.</li>
+                    <li>Click <b>View → Show hidden devices</b>.</li>
+                    <li>If your touchpad appears greyed out, right-click it and choose <b>Enable device</b>.</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>🪄 Step 5: Enable Touchpad in Settings</h2>
+                <ol>
+                    <li>Go to <b>Settings → Bluetooth & Devices → Touchpad</b>.</li>
+                    <li>Make sure the <b>Touchpad</b> switch is turned <b>On</b>.</li>
+                    <li>Check the box “Leave touchpad on when a mouse is connected.”</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>🧹 Step 6: Check for Corrupt System Files</h2>
+                <ol>
+                    <li>Search for <b>cmd</b>, right-click <b>Command Prompt</b> → Run as administrator.</li>
+                    <li>Type this command and press Enter:
+                        <code>sfc /scannow</code>
+                    </li>
+                    <li>After scanning, restart your computer and test your touchpad again.</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>💡 Step 7: Update BIOS / Firmware</h2>
+                <p>If your laptop’s firmware is outdated, it can cause hardware components like the touchpad to
+                    disappear.</p>
+                <ol>
+                    <li>Visit your laptop manufacturer’s support site.</li>
+                    <li>Check for BIOS or firmware updates and follow the installation instructions carefully.</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>🧠 Step 8: Use System Restore</h2>
+                <p>If your touchpad disappeared after a recent driver or Windows update, try restoring your system to a
+                    previous restore point.</p>
+                <ol>
+                    <li>Search for <b>System Restore</b> in the Start menu.</li>
+                    <li>Select a restore point from before the problem began.</li>
+                    <li>Follow the prompts and restart your system.</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h2>📞 Step 9: When to Visit a Technician</h2>
+                <p>If none of the above steps work, your touchpad connector may have loosened or failed. A professional
+                    can open the laptop and reseat or replace the cable safely.</p>
+            </div>
+        </section>
+
+        <div class="back-btn" style="margin-bottom:40px;">
+            <a href="index.html">← Back to Home</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

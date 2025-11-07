@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
+
+        body {
+            background-color: #f9fafc;
+            color: #2b2b2b;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #2b4c7e;
+        }
+
+        .tittle {
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        .tittle h1 {
+            font-size: 2.2rem;
+            color: #1a2b4c;
+        }
+
+        .guide {
+            max-width: 800px;
+            margin: 50px auto;
+            text-align: left;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .guide:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .step {
+            margin-bottom: 30px;
+        }
+
+        .step h2 {
+            color: #2b4c7e;
+            margin-bottom: 10px;
+        }
+
+        .step p,
+        .step ol,
+        .step ul {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .step ol,
+        .step ul {
+            margin-left: 20px;
+        }
+
+        .back-btn {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .back-btn a {
+            text-decoration: none;
+            background: #2b4c7e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            transition: 0.3s ease;
+        }
+
+        .back-btn a:hover {
+            background: #1e3560;
+        }
+    </style>
+
+    <header>
+        <h2>FixMyKeys</h2>
+    </header>
+
+    <div class="title">
+        <h1>Keyboard Locked or Disabled</h1>
+        <p>If some or all of your keys don't respond, try the following steps to unlock or re-enable
+            your keyboard.</p>
+    </div>
+
+    <section class="guide">
+        <div class="step">
+            <h2>🔒 Step 1: Check the Fn / Lock Keys</h2>
+            <p>Many laptops have an <b>Fn</b> + function key (like <b>F1–F12</b>) that toggles the
+                keyboard. Look for a key with a keyboard icon or a small lock icon.</p>
+            <ul>
+                <li>Try <b>Fn + F1</b>, <b>Fn + F6</b>, or another key with a keyboard/touchpad icon.</li>
+                <li>If your laptop has a dedicated <b>NumLock</b> or <b>ScrollLock</b>, toggle that too and test keys
+                    again.</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>⚙️ Step 2: Turn Off Filter Keys (Windows)</h2>
+            <ol>
+                <li>Open <b>Settings → Accessibility → Keyboard</b> (or press <b>Windows + I</b> then search
+                    “keyboard”).</li>
+                <li>Make sure <b>Filter Keys</b> is turned <b>Off</b>. Filter Keys can ignore quick keystrokes and feel
+                    like the keyboard is disabled.</li>
+            </ol>
+            <p>If you use a different OS, check similar accessibility settings:</p>
+            <ul>
+                <li><b>macOS:</b> System Settings → Keyboard → Disable Slow Keys/Sticky Keys.</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>🔁 Step 3: Re-enable Keyboard via Device Manager (Windows)</h2>
+            <ol>
+                <li>Press <b>Windows + X</b> → choose <b>Device Manager</b>.</li>
+                <li>Find <b>Keyboards</b>, expand it, right-click the keyboard device and choose <b>Enable device</b>
+                    (if disabled) or <b>Uninstall device</b>.</li>
+                <li>If you uninstalled, restart the computer — Windows will reinstall the driver automatically.</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h2>🔌 Step 4: Check Connection & External Keyboard</h2>
+            <p>If you have a removable keyboard (detachable or connected by cable):</p>
+            <ul>
+                <li>Power down, disconnect and reconnect the keyboard cable or ribbon (if comfortable doing so).</li>
+                <li>Try a USB keyboard — if the external keyboard works, the internal keyboard may be faulty or have a
+                    loose connection.</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>🔧 Step 5: BIOS / Firmware Check</h2>
+            <ol>
+                <li>Restart your laptop and enter the BIOS/UEFI setup (usually <b>F2</b>, <b>Del</b>, or check the boot
+                    screen).</li>
+                <li>In BIOS, check if built-in peripherals like the keyboard are enabled. If disabled, enable them and
+                    save changes.</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h2>🧹 Step 6: Clean & Inspect Physical Keys</h2>
+            <p>Dust or sticky debris can lock keys:</p>
+            <ul>
+                <li>Turn the laptop upside down and gently shake it.</li>
+                <li>Use compressed air to clean between keys.</li>
+                <li>If a specific key is stuck, carefully pry the keycap if you know how (don’t force it).</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>🛡️ Step 7: Malware & System Restore</h2>
+            <p>Some malware or system issues can interfere with input devices.</p>
+            <ul>
+                <li>Run a full antivirus scan with your preferred security software.</li>
+                <li>If problem started recently, consider System Restore (Windows) to a point before the issue began.
+                </li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>📞 Step 8: When to Seek Professional Repair</h2>
+            <p>If none of the above helps and the internal keyboard still doesn't work, visit a certified repair center
+                for hardware diagnosis — the keyboard ribbon cable or keyboard circuit may need replacement.</p>
+        </div>
+    </section>
+
+    </section>
+
+    <div class="back-btn">
+        <a href="index.html">← Back to Home</a>
+    </div>
+
+</body>
+
+</html>

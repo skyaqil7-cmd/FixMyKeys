@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
+
+        body {
+            background-color: #f9fafc;
+            color: #2b2b2b;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #2b4c7e;
+        }
+
+        .tittle {
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        .tittle h1 {
+            font-size: 2.2rem;
+            color: #1a2b4c;
+        }
+
+        .guide {
+            max-width: 800px;
+            margin: 50px auto;
+            text-align: left;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .guide:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .step {
+            margin-bottom: 30px;
+        }
+
+        .step h2 {
+            color: #2b4c7e;
+            margin-bottom: 10px;
+        }
+
+        .step p,
+        .step ol,
+        .step ul {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .step ol,
+        .step ul {
+            margin-left: 20px;
+        }
+
+        .back-btn {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .back-btn a {
+            text-decoration: none;
+            background: #2b4c7e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            transition: 0.3s ease;
+        }
+
+        .back-btn a:hover {
+            background: #1e3560;
+        }
+    </style>
+
+    <header>
+        <h2>FixMyKeys</h2>
+    </header>
+
+    <div class="title">
+        <h1>Keyboard Not Typing</h1>
+        <p>Here are 3 simple fixes you can try right now 🔧</p>
+    </div>
+
+    <section class="guide">
+        <div class="step">
+            <h2>🌀 Step 1: Restart Your Computer</h2>
+            <p>Sometimes, temporary software bugs or system errors can cause your keyboard to stop
+                responding. A quick restart often fixes this instantly.</p>
+        </div>
+
+        <div class="step">
+            <h2>⚙️ Step 2: Update Your Keyboard Driver</h2>
+            <ol>
+                <li>Press <b>Windows + X</b> → choose <b>Device Manager</b>.</li>
+                <li>Expand <b>Keyboards</b>.</li>
+                <li>Right-click your keyboard name → select <b>Update driver</b>.</li>
+                <li>Choose <b>Search automatically for drivers</b>.</li>
+            </ol>
+            <p>After updating, restart your computer again to apply changes.</p>
+        </div>
+
+        <div class="step">
+            <h2>🔌 Step 3: Test With an External Keyboard</h2>
+            <p>If an external USB keyboard works, the issue might be with your built-in keyboard
+                hardware or connection. In that case, try:</p>
+            <ul>
+                <li>Cleaning the keyboard using compressed air.</li>
+                <li>Checking if any key is stuck.</li>
+                <li>Visiting a repair shop if the problem continues.</li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-btn">
+        <a href="index.html">← Back to Home</a>
+    </div>
+
+</body>
+
+</html>
